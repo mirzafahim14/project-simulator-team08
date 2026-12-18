@@ -152,3 +152,59 @@ control access to CampusFind.
 
 \[Feature Documentation](features/F03-accounts.txt)
 
+
+
+\## F04 - Report Moderation
+
+
+
+\- Trello Card: T-29
+
+\- Assigned Member: Mirza Fahim Abdullah
+
+\- Priority: Medium
+
+
+
+\### Description
+
+
+
+The report moderation feature allows system
+
+administrators to review and manage lost and
+
+found reports to maintain reliable records.
+
+
+
+\### Acceptance Criteria
+
+
+
+\- View reported items.
+
+\- Review report details.
+
+\- Identify inappropriate reports.
+
+\- Confirm report removal.
+
+\- Preserve reports when removal is cancelled.
+
+\- Restrict unauthorized removal.
+
+
+
+\### Trello Reference
+
+
+
+\[Manage Reports](https://trello.com/c/svHQZ81M)
+
+
+
+\[Feature Documentation](features/F04-moderation.txt)
+
+
+
