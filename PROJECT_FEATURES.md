@@ -100,3 +100,55 @@ valid credentials.
 
 \[Feature Documentation](features/F02-login.txt)
 
+
+
+\## F03 - Account Management
+
+
+
+\- Trello Card: T-28
+
+\- Assigned Member: Mirza Fahim Abdullah
+
+\- Priority: High
+
+
+
+\### Description
+
+
+
+The account management feature allows system
+
+administrators to manage registered users and
+
+control access to CampusFind.
+
+
+
+\### Acceptance Criteria
+
+
+
+\- View registered user accounts.
+
+\- Create and update user accounts.
+
+\- Activate and deactivate accounts.
+
+\- Delete user accounts.
+
+\- Prevent unauthorized account management.
+
+
+
+\### Trello Reference
+
+
+
+\[Manage User Accounts](https://trello.com/c/aguPwbz3)
+
+
+
+\[Feature Documentation](features/F03-accounts.txt)
+
