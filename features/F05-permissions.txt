@@ -1,0 +1,43 @@
+Project Name: CampusFind
+Feature ID: F05
+Feature Name: Security Settings
+Trello Card Serial: 31
+Assigned Member: Mirza Fahim Abdullah
+Role: System Administrator
+
+User Story:
+As a system administrator, I want to manage
+system security so that the platform operates
+safely and reliably.
+
+Description:
+The security settings feature allows authorized
+administrators to manage role-based permissions,
+monitor login activities and restrict
+unauthorized access.
+
+Feature Requirements:
+1. View existing user roles.
+2. Assign role-based permissions.
+3. Modify access permissions.
+4. Monitor login activities.
+5. Restrict unauthorized access.
+6. Protect sensitive user information.
+
+Acceptance Criteria:
+1. Only authorized administrators can
+   access security settings.
+2. Role permissions can be updated.
+3. Login activities can be viewed.
+4. Unauthorized actions are denied.
+5. Updated permissions are applied correctly.
+6. Sensitive credentials are not displayed
+   in activity logs.
+
+Expected Result:
+The system administrator can manage security
+settings and maintain appropriate access
+control across CampusFind.
+
+Trello Reference:
+https://trello.com/c/SuRG4vFk

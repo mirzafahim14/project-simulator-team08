@@ -42,3 +42,219 @@ access the CampusFind system.
 
 \[Feature Documentation](features/F01-registration.txt)
 
+
+
+\## F02 - Role-Based Login
+
+
+
+\- Trello Cards: T-2, T-12, T-20, T-27
+
+\- Assigned Member: Mirza Fahim Abdullah
+
+\- Priority: High
+
+
+
+\### Description
+
+
+
+The role-based login feature allows students,
+
+faculty members, security officers and system
+
+administrators to access CampusFind using
+
+valid credentials.
+
+
+
+\### Acceptance Criteria
+
+
+
+\- Validate login credentials.
+
+\- Reject invalid login attempts.
+
+\- Provide role-specific dashboards.
+
+\- Prevent unauthorized access.
+
+
+
+\### Trello References
+
+
+
+\- \[Student Login](https://trello.com/c/x2Xq2te3)
+
+\- \[Faculty Login](https://trello.com/c/c320Q1ua)
+
+\- \[Security Login](https://trello.com/c/24PUnihV)
+
+\- \[Admin Login](https://trello.com/c/vC1NjPLC)
+
+
+
+\[Feature Documentation](features/F02-login.txt)
+
+
+
+\## F03 - Account Management
+
+
+
+\- Trello Card: T-28
+
+\- Assigned Member: Mirza Fahim Abdullah
+
+\- Priority: High
+
+
+
+\### Description
+
+
+
+The account management feature allows system
+
+administrators to manage registered users and
+
+control access to CampusFind.
+
+
+
+\### Acceptance Criteria
+
+
+
+\- View registered user accounts.
+
+\- Create and update user accounts.
+
+\- Activate and deactivate accounts.
+
+\- Delete user accounts.
+
+\- Prevent unauthorized account management.
+
+
+
+\### Trello Reference
+
+
+
+\[Manage User Accounts](https://trello.com/c/aguPwbz3)
+
+
+
+\[Feature Documentation](features/F03-accounts.txt)
+
+
+
+\## F04 - Report Moderation
+
+
+
+\- Trello Card: T-29
+
+\- Assigned Member: Mirza Fahim Abdullah
+
+\- Priority: Medium
+
+
+
+\### Description
+
+
+
+The report moderation feature allows system
+
+administrators to review and manage lost and
+
+found reports to maintain reliable records.
+
+
+
+\### Acceptance Criteria
+
+
+
+\- View reported items.
+
+\- Review report details.
+
+\- Identify inappropriate reports.
+
+\- Confirm report removal.
+
+\- Preserve reports when removal is cancelled.
+
+\- Restrict unauthorized removal.
+
+
+
+\### Trello Reference
+
+
+
+\[Manage Reports](https://trello.com/c/svHQZ81M)
+
+
+
+\[Feature Documentation](features/F04-moderation.txt)
+
+
+
+
+
+\## F05 - Security Settings
+
+
+
+\- Trello Card: T-31
+
+\- Assigned Member: Mirza Fahim Abdullah
+
+
+
+\### Description
+
+
+
+The security settings feature allows authorized
+
+system administrators to manage role permissions,
+
+monitor login activities and protect user data.
+
+
+
+\### Acceptance Criteria
+
+
+
+\- Manage role-based permissions.
+
+\- Monitor login activities.
+
+\- Restrict unauthorized access.
+
+\- Protect sensitive user information.
+
+\- Apply updated permissions correctly.
+
+
+
+\### Trello Reference
+
+
+
+\[Manage System Security](https://trello.com/c/SuRG4vFk)
+
+
+
+\[Feature Documentation](features/F05-permissions.txt)
+
