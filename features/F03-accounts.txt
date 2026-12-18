@@ -1,0 +1,40 @@
+Project Name: CampusFind
+Feature ID: F03
+Feature Name: Account Management
+Trello Card Serial: 28
+Assigned Member: Mirza Fahim Abdullah
+Role: System Administrator
+Priority: High
+
+User Story:
+As a system administrator, I want to manage
+user accounts so that I can control system access.
+
+Description:
+The account management feature allows
+administrators to create, update, activate,
+deactivate and delete user accounts.
+
+Feature Requirements:
+1. View registered user accounts.
+2. Add new user accounts.
+3. Update user information.
+4. Activate user accounts.
+5. Deactivate user accounts.
+6. Delete user accounts.
+7. Restrict unauthorized account management.
+
+Acceptance Criteria:
+1. Administrators can view registered users.
+2. Account information can be updated.
+3. Accounts can be activated or deactivated.
+4. Deactivated users cannot log in.
+5. Only authorized administrators can
+   manage user accounts.
+
+Expected Result:
+The administrator can successfully manage
+user accounts and control access to CampusFind.
+
+Trello Reference:
+https://trello.com/c/aguPwbz3
