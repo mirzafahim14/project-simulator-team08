@@ -1,0 +1,65 @@
+Project Name: CampusFind
+Feature ID: F02
+Feature Name: Role-Based Login
+Assigned Member: Mirza Fahim Abdullah
+Priority: High
+
+Trello Card: 02
+Title: Student Login
+Role: Student
+
+Description:
+As a student, I want to log in to the system
+so that I can access my CampusFind account.
+
+Trello Reference:
+https://trello.com/c/x2Xq2te3
+
+Trello Card: 12
+Title: Faculty Login
+Role: Faculty Member
+
+Description:
+As a faculty member, I want to log in to
+the system so that I can use CampusFind.
+
+Trello Reference:
+https://trello.com/c/c320Q1ua
+
+Trello Card: 20
+Title: Security Login
+Role: Security Officer
+
+Description:
+As a security officer, I want to log in to
+the system so that I can manage found items
+and handover activities.
+
+Trello Reference:
+https://trello.com/c/24PUnihV
+
+Trello Card: 27
+Title: Admin Login
+Role: System Administrator
+
+Description:
+As a system administrator, I want to log in
+to the system so that I can manage the
+CampusFind platform.
+
+Trello Reference:
+https://trello.com/c/vC1NjPLC
+
+Acceptance Criteria:
+1. Users must enter valid login credentials.
+2. Invalid credentials must be rejected.
+3. Students can access the student dashboard.
+4. Faculty can access the faculty dashboard.
+5. Security officers can access the security panel.
+6. Administrators can access the admin dashboard.
+7. Unauthorized access must be prevented.
+
+Expected Result:
+Each authenticated user is redirected to
+the appropriate dashboard according to
+their assigned role.

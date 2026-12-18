@@ -1,0 +1,41 @@
+Project Name: CampusFind
+Feature ID: F04
+Feature Name: Report Moderation
+Trello Card Serial: 29
+Assigned Member: Mirza Fahim Abdullah
+Role: System Administrator
+Priority: Medium
+
+User Story:
+As a system administrator, I want to manage
+reports so that I can maintain reliable
+system records.
+
+Description:
+The report moderation feature allows
+administrators to review lost and found
+reports and remove inappropriate,
+duplicate or fraudulent reports.
+
+Feature Requirements:
+1. View lost and found reports.
+2. Review reported item details.
+3. Identify inappropriate reports.
+4. Identify duplicate reports.
+5. Request confirmation before removal.
+6. Remove confirmed fraudulent reports.
+
+Acceptance Criteria:
+1. Administrators can view reported items.
+2. Report details are displayed correctly.
+3. A confirmation message appears before removal.
+4. Confirmed reports are removed from listings.
+5. Cancelled removal keeps the report unchanged.
+6. Unauthorized users cannot remove reports.
+
+Expected Result:
+Administrators can maintain accurate and
+reliable lost and found records.
+
+Trello Reference:
+https://trello.com/c/svHQZ81M
