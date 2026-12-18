@@ -1,0 +1,25 @@
+Project Name: CampusFind
+Feature ID: F01
+Trello Card Serial: 01
+Feature Name: Student Registration
+Assigned Member: Mirza Fahim Abdullah
+Priority: High
+
+User Story:
+As a student, I want to register an account so that
+I can use the CampusFind system.
+
+Description:
+Students can create a new account using their
+name, student ID, university email and password.
+
+Acceptance Criteria:
+1. Registration form is displayed.
+2. All mandatory fields are validated.
+3. Invalid email addresses are rejected.
+4. Duplicate accounts are prevented.
+5. Password and confirm password must match.
+6. Account is created successfully.
+
+Trello Link:
+https://trello.com/c/EnzjA4nl
