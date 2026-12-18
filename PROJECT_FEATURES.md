@@ -208,3 +208,53 @@ found reports to maintain reliable records.
 
 
 
+
+
+\## F05 - Security Settings
+
+
+
+\- Trello Card: T-31
+
+\- Assigned Member: Mirza Fahim Abdullah
+
+
+
+\### Description
+
+
+
+The security settings feature allows authorized
+
+system administrators to manage role permissions,
+
+monitor login activities and protect user data.
+
+
+
+\### Acceptance Criteria
+
+
+
+\- Manage role-based permissions.
+
+\- Monitor login activities.
+
+\- Restrict unauthorized access.
+
+\- Protect sensitive user information.
+
+\- Apply updated permissions correctly.
+
+
+
+\### Trello Reference
+
+
+
+\[Manage System Security](https://trello.com/c/SuRG4vFk)
+
+
+
+\[Feature Documentation](features/F05-permissions.txt)
+
