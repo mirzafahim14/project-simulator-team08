@@ -284,3 +284,17 @@ Students present a one-time password (OTP). Officers verify it before release.
 
 \[Feature details](features/F17-otp.txt)
 
+
+
+\## F18 - Item custody
+
+Trello: 24 | Member: Mehedi
+
+
+
+Security officers record each recovered item and its storage location.
+
+
+
+\[Feature details](features/F18-custody.txt)
+
