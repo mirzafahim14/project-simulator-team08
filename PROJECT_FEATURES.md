@@ -258,3 +258,17 @@ monitor login activities and protect user data.
 
 \[Feature Documentation](features/F05-permissions.txt)
 
+\## F16 - Ownership review
+
+Trello: 21 + 22 | Member: Mehedi
+
+
+
+Officers review pending claims and verify or reject ownership evidence.
+
+
+
+\[Feature details](features/F16-ownership.txt)
+
+
+
