@@ -298,3 +298,17 @@ Security officers record each recovered item and its storage location.
 
 \[Feature details](features/F18-custody.txt)
 
+
+
+\## F19 - Item handover
+
+Trello: 25 | Member: Mehedi
+
+
+
+After OTP verification, officers record the handover date and time.
+
+
+
+\[Feature details](features/F19-handover.txt)
+
