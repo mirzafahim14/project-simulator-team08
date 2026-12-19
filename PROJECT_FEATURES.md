@@ -312,3 +312,17 @@ After OTP verification, officers record the handover date and time.
 
 \[Feature details](features/F19-handover.txt)
 
+
+
+\## F20 - Handover records
+
+Trello: 18 + 26 | Member: Mehedi
+
+
+
+Staff and security officers can review completed returns.
+
+
+
+\[Feature details](features/F20-history.txt)
+
