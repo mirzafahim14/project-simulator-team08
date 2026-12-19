@@ -272,3 +272,15 @@ Officers review pending claims and verify or reject ownership evidence.
 
 
 
+\## F17 - OTP verification
+
+Trello: 10 + 23 | Member: Mehedi
+
+
+
+Students present a one-time password (OTP). Officers verify it before release.
+
+
+
+\[Feature details](features/F17-otp.txt)
+
