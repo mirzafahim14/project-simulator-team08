@@ -269,7 +269,7 @@ Officers review pending claims and verify or reject ownership evidence.
 
 
 \[Feature details](features/F16-ownership.txt)
-https://trello.com/c/1o3qA5aw?utm_source=chatgpt.com
+https://trello.com/c/1o3qA5aw
 
 
 
@@ -284,7 +284,7 @@ Students present a one-time password (OTP). Officers verify it before release.
 
 
 \[Feature details](features/F17-otp.txt)
-https://trello.com/c/0SYzGYeP?utm_source=chatgpt.com
+https://trello.com/c/0SYzGYeP
 
 
 
@@ -300,7 +300,7 @@ Security officers record each recovered item and its storage location.
 
 
 \[Feature details](features/F18-custody.txt)
-https://trello.com/c/fc4LYNcu?utm_source=chatgpt.com
+https://trello.com/c/fc4LYNcu
 
 
 
@@ -315,7 +315,7 @@ After OTP verification, officers record the handover date and time.
 
 
 \[Feature details](features/F19-handover.txt)
-https://trello.com/c/lFW8hhPQ?utm_source=chatgpt.com
+https://trello.com/c/lFW8hhPQ
 
 
 
@@ -330,5 +330,5 @@ Staff and security officers can review completed returns.
 
 
 \[Feature details](features/F20-history.txt)
-https://trello.com/c/gH4j98u2?utm_source=chatgpt.com
+https://trello.com/c/gH4j98u2
 
