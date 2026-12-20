@@ -346,4 +346,15 @@ CampusFind alerts a student when a found report matches their lost item.
 
 
 \[Feature details](features/F11-matching.txt)
+\## F06 - Lost item reporting
+
+Trello: 03 + 13 | Member: Saif
+
+
+
+Students and faculty report missing items with a date and location.
+
+
+
+\[Feature details](features/F06-lost.txt)
 
