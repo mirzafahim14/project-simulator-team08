@@ -1,0 +1,15 @@
+
+F13 - Visitor scan and notification
+Member: Zayed
+Card 32 | Scan QR Code | Visitor
+
+Scan an item tag and display only information permitted for visitors.
+https://trello.com/c/zHyHJg0M
+
+Card 33 | Notify Owner | Visitor
+
+Notify the owner about the item without revealing private contact details.
+https://trello.com/c/sOTIitSu
+
+Proposed check:
+A valid scan opens a private message form. An invalid code blocks submission.
