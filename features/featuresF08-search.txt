@@ -1,0 +1,16 @@
+F08 - Item Search
+
+Trello: 05 + 15
+Member: Saif
+
+Description:
+Students and faculty can search for lost and found items reported on campus to help identify and recover missing belongings.
+
+Requirements:
+1. Users can search items using keywords.
+2. Users can filter items by category.
+3. Users can filter items by date.
+4. Users can filter items by location.
+5. Users can view matching lost and found item reports.
+6. Users can view item details, including description, photo, date, and location.
+7. The system displays a message when no matching items are found.
