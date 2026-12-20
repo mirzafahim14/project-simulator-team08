@@ -358,3 +358,18 @@ Students and faculty report missing items with a date and location.
 
 \[Feature details](features/F06-lost.txt)
 
+## F07 - Found item reporting
+
+Trello: 04 + 14 | Member: Saif
+
+Students and faculty report found items with a date, location, description, and photo.
+
+[Feature details](features/F07-found.txt)
+
+## F08 - Item search
+
+Trello: 05 + 15 | Member: Saif
+
+Students and faculty search for lost and found items using keywords, categories, dates, and locations.
+
+[Feature details](features/F08-search.txt)
