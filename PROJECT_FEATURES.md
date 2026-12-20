@@ -373,3 +373,11 @@ Trello: 05 + 15 | Member: Saif
 Students and faculty search for lost and found items using keywords, categories, dates, and locations.
 
 [Feature details](features/F08-search.txt)
+
+## F10 - Complaint handling
+
+Trello: 19 + 30 | Member: Saif
+
+Students and faculty submit complaints about lost and found item reports, while administrators review and manage complaints.
+
+[Feature details](features/F10-complaint.txt)
