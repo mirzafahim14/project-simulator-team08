@@ -1,0 +1,12 @@
+F06 - Lost item reporting
+Member: Saif
+
+Card 03 | Report Lost Item | Student
+Inform the campus community about a missing belonging.
+https://trello.com/c/Y3WvuZ5a
+
+Card 13 | Faculty Report Lost Item | Faculty
+Create a lost item report for a missing belonging.
+https://trello.com/c/SsS59aHa
+
+Proposed check: Both roles can create a Lost report. A missing item name blocks submission.
