@@ -289,6 +289,7 @@ https://trello.com/c/0SYzGYeP
 
 
 
+
 \## F18 - Item custody
 
 Trello: 24 | Member: Mehedi
@@ -331,4 +332,18 @@ Staff and security officers can review completed returns.
 
 \[Feature details](features/F20-history.txt)
 https://trello.com/c/gH4j98u2
+
+
+
+\## F06 - Lost item reporting
+
+Trello: 03 + 13 | Member: Saif
+
+
+
+Students and faculty report missing items with a date and location.
+
+
+
+\[Feature details](features/F06-lost.txt)
 
