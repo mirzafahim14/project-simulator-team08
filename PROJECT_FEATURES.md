@@ -410,3 +410,11 @@ Visitors can scan a tag and message the owner without seeing private details.
 
 
 \[Feature details](features/F13-visitor.txt)
+
+## F14 - Claim submission
+
+Trello: 09 | Member: Zayed
+
+Students can submit evidence when claiming a found item.
+
+[Feature details](features/F14-claim.txt)

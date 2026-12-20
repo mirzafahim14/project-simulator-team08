@@ -1,0 +1,7 @@
+F14 - Claim submission
+Member: Zayed
+Card 09 | Claim Found Item | Student
+Request recovery of an item listed as found.
+https://trello.com/c/VR9QSCuL
+Proposed check:
+Submitting ownership evidence creates a pending request for the selected item.
