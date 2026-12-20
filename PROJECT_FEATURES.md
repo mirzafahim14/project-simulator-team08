@@ -289,6 +289,7 @@ https://trello.com/c/0SYzGYeP
 
 
 
+
 \## F18 - Item custody
 
 Trello: 24 | Member: Mehedi
@@ -331,4 +332,18 @@ Staff and security officers can review completed returns.
 
 \[Feature details](features/F20-history.txt)
 https://trello.com/c/gH4j98u2
+
+
+
+\## F11 - Smart matching and alerts
+
+Trello: 06 + 07 | Member: Zayed
+
+
+
+CampusFind alerts a student when a found report matches their lost item.
+
+
+
+\[Feature details](features/F11-matching.txt)
 
