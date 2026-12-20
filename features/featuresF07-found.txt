@@ -1,0 +1,16 @@
+F07 - Found Item Reporting
+
+Trello: 04 + 14
+Member: Saif
+
+Description:
+Students and faculty can report items they have found on campus so that the rightful owners can identify and recover their belongings.
+
+Requirements:
+1. Users can enter the found item's name.
+2. Users can provide a description of the item.
+3. Users can specify where the item was found.
+4. Users can enter the date the item was found.
+5. Users can upload a photo of the found item.
+6. Users can submit the found item report.
+7. The system displays a confirmation after successful submission.
