@@ -335,6 +335,17 @@ https://trello.com/c/gH4j98u2
 
 
 
+\## F11 - Smart matching and alerts
+
+Trello: 06 + 07 | Member: Zayed
+
+
+
+CampusFind alerts a student when a found report matches their lost item.
+
+
+
+\[Feature details](features/F11-matching.txt)
 \## F06 - Lost item reporting
 
 Trello: 03 + 13 | Member: Saif
