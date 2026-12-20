@@ -418,3 +418,11 @@ Trello: 09 | Member: Zayed
 Students can submit evidence when claiming a found item.
 
 [Feature details](features/F14-claim.txt)
+
+## F15 - Recovery status
+
+Trello: 11 | Member: Zayed
+
+Students can track the status of their own recovery requests.
+
+[Feature details](features/F15-status.txt)
