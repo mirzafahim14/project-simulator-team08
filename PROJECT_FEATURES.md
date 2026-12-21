@@ -375,6 +375,13 @@ Students and faculty search for lost and found items using keywords, categories,
 
 [Feature details](features/F08-search.txt)
 
+## F09 - Report monitoring
+
+Trello: 16 + 17 | Member: Saif
+
+Administrators monitor submitted lost and found item reports, review report details, and track their status.
+
+[Feature details](features/F09-monitoring.txt)
 ## F10 - Complaint handling
 
 Trello: 19 + 30 | Member: Saif
