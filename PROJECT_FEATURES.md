@@ -6,7 +6,7 @@
 
 \- Trello Card: T-1
 
-\- Assigned Member: Mirza Fahim Abdullah
+
 
 \- Priority: High
 
