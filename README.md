@@ -8,15 +8,6 @@ This repository documents the proposed system and the team's Git workflow. It co
 
 [the feature guide](PROJECT_FEATURES.md) · [FEATURES](features/) · [Review requests](https://github.com/mirzafahim14/project-simulator-team08/pulls?q=is%3Apr+is%3Amerged)
 
-## How an item gets back to its owner
-
-Suppose a student leaves a backpack in the library.
-
-1. **Report.** The student records when and where the backpack went missing. A faculty member who finds it submits a description and photo.
-2. **Match.** The student can search the reports. CampusFind also sends an alert when a found item matches the lost report.
-3. **Claim.** The student submits evidence of ownership. A security officer reviews the claim and records where the backpack is stored.
-4. **Return.** The student presents a one-time password (OTP). After verification, the officer records the handover date and time.
-
 ## Feature directory
 
 Select a feature to open its specification. The last column lists the Trello cards grouped under that feature.
