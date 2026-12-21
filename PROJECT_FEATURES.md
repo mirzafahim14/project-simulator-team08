@@ -73,7 +73,7 @@ Administrators review lost and found reports and remove inappropriate submission
 
 - **Assigned member:** Mirza Fahim Abdullah
 - **Trello cards:** T-31 · [View card](https://trello.com/c/SuRG4vFk)
-- **Priority:** —
+
 - **Documentation:** [F05-permissions.txt](features/F05-permissions.txt)
 
 ### Description
@@ -89,7 +89,7 @@ Authorized administrators manage permissions and monitor sign-in activity.
 
 - **Assigned member:** Saif
 - **Trello cards:** T-3, T-13
-- **Priority:** —
+
 - **Documentation:** [F06-lost.txt](features/F06-lost.txt)
 
 ### Description
@@ -105,7 +105,7 @@ Students and faculty members report missing items.
 
 - **Assigned member:** Saif
 - **Trello cards:** T-4, T-14
-- **Priority:** —
+
 - **Documentation:** [F07-found.txt](features/F07-found.txt)
 
 ### Description
@@ -121,7 +121,6 @@ Students and faculty members report items they find.
 
 - **Assigned member:** Saif
 - **Trello cards:** T-5, T-15
-- **Priority:** —
 - **Documentation:** [F08-search.txt](features/F08-search.txt)
 
 ### Description
@@ -137,7 +136,7 @@ Students and faculty members search lost and found reports.
 
 - **Assigned member:** Saif
 - **Trello cards:** T-16, T-17
-- **Priority:** —
+
 - **Documentation:** [F09-monitoring.txt](features/F09-monitoring.txt)
 
 ### Description
@@ -153,7 +152,7 @@ Administrators track the status of submitted lost and found reports.
 
 - **Assigned member:** Saif
 - **Trello cards:** T-19, T-30
-- **Priority:** —
+
 - **Documentation:** [F10-complaint.txt](features/F10-complaint.txt)
 
 ### Description
@@ -169,7 +168,7 @@ Students and faculty members submit complaints about lost and found reports. Adm
 
 - **Assigned member:** Zayed
 - **Trello cards:** T-6, T-7
-- **Priority:** —
+
 - **Documentation:** [F11-matching.txt](features/F11-matching.txt)
 
 ### Description
@@ -185,7 +184,6 @@ CampusFind compares found item reports with items reported lost.
 
 - **Assigned member:** Zayed
 - **Trello cards:** T-8
-- **Priority:** —
 - **Documentation:** [F12-personal-qr.txt](features/F12-personal-qr.txt)
 
 ### Description
@@ -201,7 +199,6 @@ Students generate a personal QR code for their belongings.
 
 - **Assigned member:** Zayed
 - **Trello cards:** T-32, T-33
-- **Priority:** —
 - **Documentation:** [F13-visitor.txt](features/F13-visitor.txt)
 
 ### Description
@@ -217,7 +214,7 @@ Visitors scan a tag to contact the owner without seeing private details.
 
 - **Assigned member:** Zayed
 - **Trello cards:** T-9
-- **Priority:** —
+
 - **Documentation:** [F14-claim.txt](features/F14-claim.txt)
 
 ### Description
@@ -233,7 +230,6 @@ Students submit ownership evidence to claim a found item.
 
 - **Assigned member:** Zayed
 - **Trello cards:** T-11
-- **Priority:** —
 - **Documentation:** [F15-status.txt](features/F15-status.txt)
 
 ### Description
@@ -249,7 +245,7 @@ Students track their own recovery requests.
 
 - **Assigned member:** Mehedi
 - **Trello cards:** T-21, T-22 · [View card](https://trello.com/c/1o3qA5aw)
-- **Priority:** —
+
 - **Documentation:** [F16-ownership.txt](features/F16-ownership.txt)
 
 ### Description
@@ -265,7 +261,6 @@ Officers assess ownership evidence for pending claims.
 
 - **Assigned member:** Mehedi
 - **Trello cards:** T-10, T-23 · [View card](https://trello.com/c/0SYzGYeP)
-- **Priority:** —
 - **Documentation:** [F17-otp.txt](features/F17-otp.txt)
 
 ### Description
@@ -281,7 +276,6 @@ Students present a one-time password (OTP) to an officer before collecting an it
 
 - **Assigned member:** Mehedi
 - **Trello cards:** T-24 · [View card](https://trello.com/c/fc4LYNcu)
-- **Priority:** —
 - **Documentation:** [F18-custody.txt](features/F18-custody.txt)
 
 ### Description
@@ -297,7 +291,7 @@ Security officers record recovered items and their storage locations.
 
 - **Assigned member:** Mehedi
 - **Trello cards:** T-25 · [View card](https://trello.com/c/lFW8hhPQ)
-- **Priority:** —
+
 - **Documentation:** [F19-handover.txt](features/F19-handover.txt)
 
 ### Description
@@ -313,7 +307,7 @@ Officers document the return of an item after OTP verification.
 
 - **Assigned member:** Mehedi
 - **Trello cards:** T-18, T-26 · [View card](https://trello.com/c/gH4j98u2)
-- **Priority:** —
+
 - **Documentation:** [F20-history.txt](features/F20-history.txt)
 
 ### Description
