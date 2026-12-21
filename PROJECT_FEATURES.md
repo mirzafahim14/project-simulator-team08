@@ -346,7 +346,8 @@ CampusFind alerts a student when a found report matches their lost item.
 
 
 \[Feature details](features/F11-matching.txt)
-\## F06 - Lost item reporting
+
+## F06 - Lost item reporting
 
 Trello: 03 + 13 | Member: Saif
 
@@ -381,3 +382,54 @@ Trello: 16 + 17 | Member: Saif
 Administrators monitor submitted lost and found item reports, review report details, and track their status.
 
 [Feature details](features/F09-monitoring.txt)
+## F10 - Complaint handling
+
+Trello: 19 + 30 | Member: Saif
+
+Students and faculty submit complaints about lost and found item reports, while administrators review and manage complaints.
+
+[Feature details](features/F10-complaint.txt)
+
+
+
+\## F12 - Personal QR generation
+
+Trello: 08 | Member: Zayed
+
+
+
+Students can generate and download a personal QR code.
+
+
+
+\[Feature details](features/F12-personal-qr.txt)
+
+
+
+\## F13 - Visitor scan and notification
+
+Trello: 32 + 33 | Member: Zayed
+
+
+
+Visitors can scan a tag and message the owner without seeing private details.
+
+
+
+\[Feature details](features/F13-visitor.txt)
+
+## F14 - Claim submission
+
+Trello: 09 | Member: Zayed
+
+Students can submit evidence when claiming a found item.
+
+[Feature details](features/F14-claim.txt)
+
+## F15 - Recovery status
+
+Trello: 11 | Member: Zayed
+
+Students can track the status of their own recovery requests.
+
+[Feature details](features/F15-status.txt)

@@ -1,0 +1,18 @@
+F10 - Complaint Handling
+
+Trello: 19 + 30
+Member: Saif
+
+Description:
+Students and faculty can submit complaints related to lost and found item reports. Administrators can review complaints and take appropriate action.
+
+Requirements:
+1. Users can submit a complaint.
+2. Users can provide a complaint title and description.
+3. Users can select the related lost or found item report.
+4. Users can submit the complaint.
+5. Administrators can view submitted complaints.
+6. Administrators can review complaint details.
+7. Administrators can update complaint status.
+8. The system displays a confirmation after successful complaint submission.
+9. The system displays a message when no complaints are available.

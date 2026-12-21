@@ -1,0 +1,7 @@
+F15 - Recovery status
+Member: Zayed
+Card 11 | View Recovery Status | Student
+Check the current state of a recovery request.
+https://trello.com/c/n660d2tb
+Proposed check:
+The student sees the latest decision for their own claim only.
