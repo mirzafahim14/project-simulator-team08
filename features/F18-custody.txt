@@ -1,0 +1,10 @@
+F18 - Item custody
+
+Member: Mehedi
+
+Card 24 | Manage Recovered Items | Security officer
+Maintain the status of physical items in custody.
+https://trello.com/c/fc4LYNcu
+
+Proposed check:
+Save locker L-04 and check that the item appears in custody.

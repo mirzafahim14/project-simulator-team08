@@ -1,0 +1,13 @@
+F20 - Handover records
+Member: Mehedi
+
+Card 18 | View Handover Records | Administrative staff
+Inspect completed handovers for institutional record keeping.
+https://trello.com/c/gH4j98u2
+
+Card 26 | View Handover History | Security officer
+Review previous returns to track item recoveries.
+https://trello.com/c/kQjU3ovO
+
+Proposed check:
+Both roles see the same return. Pending claims stay out of the history.

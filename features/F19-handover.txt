@@ -1,0 +1,9 @@
+F19 - Item handover
+Member: Mehedi
+
+Card 25 | Complete Item Handover | Security officer
+Mark a successful return as Recovered or Handover Completed.
+https://trello.com/c/lFW8hhPQ
+
+Proposed check:
+Block early release. After verification, save one dated return record.

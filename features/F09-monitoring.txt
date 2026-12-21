@@ -1,0 +1,16 @@
+F09 - Report Monitoring
+
+Trello: 16 + 17
+Member: Saif
+
+Description:
+Administrators can monitor submitted lost and found item reports to manage and track reported items on campus.
+
+Requirements:
+1. Administrators can view submitted lost and found reports.
+2. Administrators can view individual report details.
+3. Administrators can see report information including item name, description, photo, date, and location.
+4. Administrators can monitor the status of each report.
+5. Administrators can update report status when necessary.
+6. Administrators can identify and review new reports.
+7. The system displays a message when no reports are available.

@@ -1,0 +1,10 @@
+F16 - Ownership review
+Member: Mehedi
+Card 21 | View Recovery Requests | Security officer
+List pending recovery requests for inspection.
+https://trello.com/c/1o3qA5aw
+Card 22 | Verify Ownership | Security officer
+Check ownership evidence and verify or reject the claim.
+https://trello.com/c/3VdgPap9
+Proposed check:
+Approve one claim and reject another. Only the approved claim gets an OTP.

@@ -1,0 +1,14 @@
+F17 - OTP verification
+
+Member: Mehedi
+
+Card 10 | OTP Verification | Student
+Present an OTP to confirm identity before collection.
+https://trello.com/c/0SYzGYeP
+
+Card 23 | Verify OTP | Security officer
+Check a claimant’s code and show Verified or Invalid.
+https://trello.com/c/a1TrZj6X
+
+Proposed check:
+Reject an incorrect code. Accept a valid code for the approved claim.

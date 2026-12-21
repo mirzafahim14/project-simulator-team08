@@ -1,0 +1,13 @@
+F11 - Smart matching and alerts
+Member: Zayed
+Card 06 | Smart Item Matching | Student
+Identify possible matches for a lost item.
+https://trello.com/c/oemk5FOB
+
+Card 07 | Smart Match Notification | Student
+Alert the student when a possible match is found.
+https://trello.com/c/JDfuchSi
+
+Proposed check:
+A matching report alerts the correct student.
+An unrelated report sends no alert.

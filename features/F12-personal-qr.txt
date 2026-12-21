@@ -1,0 +1,11 @@
+
+F12 - Personal QR generation
+Member: Zayed
+Card 08 | Generate Personal QR Code | Student
+
+Generate a personal QR code for belongings so finders can report them.
+
+https://trello.com/c/JnmDaBTi
+
+Proposed check:
+Two student accounts receive distinct QR codes with no readable private details.
