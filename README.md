@@ -6,7 +6,7 @@ CampusFind helps students and faculty report missing belongings, find possible m
 
 This repository documents the proposed system and the team's Git workflow. It contains requirements and acceptance criteria for 20 features mapped to 33 Trello cards. There is no application to install or run.
 
-[Read the feature guide](PROJECT_FEATURES.md) · [Browse individual specifications](features/) · [Review merged pull requests](https://github.com/mirzafahim14/project-simulator-team08/pulls?q=is%3Apr+is%3Amerged)
+[the feature guide](PROJECT_FEATURES.md) · [FEATURES](features/) · [Review requests](https://github.com/mirzafahim14/project-simulator-team08/pulls?q=is%3Apr+is%3Amerged)
 
 ## How an item gets back to its owner
 
@@ -60,4 +60,3 @@ Select a feature to open its specification. The last column lists the Trello car
 3. **Staging** — Compare `dev` with `stage`. Check filenames, documentation links and acceptance criteria before merging.
 4. **Main** — Merge the reviewed documentation from `stage` into `main`.
 
-The initial set of 20 feature documents was integrated in [staging PR #33](https://github.com/mirzafahim14/project-simulator-team08/pull/33) and published to the default branch in [PR #34](https://github.com/mirzafahim14/project-simulator-team08/pull/34).
